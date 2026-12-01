@@ -57,6 +57,7 @@ The **`{ }`** button in the nav bar renders the whole portfolio as a `GET /api/v
 ├── index.html            # the entire site: markup, styles and scripts
 ├── Juhi_Jain_Resume.pdf  # downloadable resume (hero, contact and the `resume` command)
 ├── favicon.svg           # browser-tab icon
+├── og-image.png          # link-preview image for LinkedIn, WhatsApp, etc.
 ├── README.md
 └── .gitignore
 ```
